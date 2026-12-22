@@ -1,0 +1,25 @@
+{
+  "hardware": "Tesla T4",
+  "precision": "FP32",
+  "batch_size": 1,
+  "input_shape": [
+    1,
+    3,
+    96,
+    96
+  ],
+  "engine_size_bytes": 8189908,
+  "build_seconds": 35.73239231109619,
+  "latency_ms": {
+    "runs": 100,
+    "mean_ms": 0.8882432001829147,
+    "p50_ms": 0.884768009185791,
+    "p95_ms": 0.9055744171142578,
+    "min_ms": 0.8814079761505127,
+    "max_ms": 0.9524160027503967
+  },
+  "torch": "2.11.0+cu130",
+  "tensorrt": "11.5.0.63",
+  "onnx": "1.23.2",
+  "note": "TensorRT 11.5 strongly typed FP32 inference benchmark; accuracy is measured by the PyTorch/ONNX Runtime FER2013 run, not re-evaluated here. FP16 requires ONNX/ModelOpt conversion."
+}

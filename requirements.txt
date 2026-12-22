@@ -1,0 +1,10 @@
+# Main project dependencies. The Kaggle image already provides most of them.
+torch
+torchvision
+numpy
+pandas
+scikit-learn
+matplotlib
+pillow
+onnxruntime
+opencv-python-headless

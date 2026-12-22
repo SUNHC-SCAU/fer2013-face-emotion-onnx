@@ -1,0 +1,22 @@
+{
+  "model_name": "mobilenet_v3_small",
+  "num_classes": 7,
+  "labels": [
+    "angry",
+    "disgust",
+    "fear",
+    "happy",
+    "sad",
+    "surprise",
+    "neutral"
+  ],
+  "input_shape": [
+    1,
+    3,
+    96,
+    96
+  ],
+  "normalization": "imagenet_rgb",
+  "source_split": "FER2013 official Training / PublicTest / PrivateTest",
+  "onnx_export_error": null
+}
